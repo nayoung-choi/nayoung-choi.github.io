@@ -8,7 +8,7 @@ layout: default
 
 🏆 Received the Innovation of the Year Award for Tinker Tales at Emory's 20th Annual Celebration of Technology and Innovation (Apr 2026). <b> <a href="https://news.emory.edu/stories/2026/04/emory-innovations-and-researchers-honored-annual-ceremony" target="_blank">[article]</a> </b>
 
-📢 Gave a media interview on sLLM distillation for NAVER Search ranking (Apr 2024). <b> <a href="https://www.ddaily.co.kr/page/view/2024042516090288558" target="_blank">[article]</a> </b>
+📢 Featured in a media interview on sLLM distillation for NAVER Search ranking (Apr 2024). <b> <a href="https://www.ddaily.co.kr/page/view/2024042516090288558" target="_blank">[article]</a> </b>
 
 🏆 Placed 3rd in NAVER AI RUSH and joined NAVER (Jan 2022). <b> <a href="https://www.youtube.com/watch?v=DmYW-mt6vfY" target="_blank">[video]</a> </b>
 
